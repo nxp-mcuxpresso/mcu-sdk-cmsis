@@ -864,6 +864,31 @@ typedef struct
 #define SCB_NSACR_CPn_Pos                   0U                                            /*!< SCB NSACR: CPn Position */
 #define SCB_NSACR_CPn_Msk                  (1UL /*<< SCB_NSACR_CPn_Pos*/)                 /*!< SCB NSACR: CPn Mask */
 
+/** \brief SCB Secure Fault Status Register Definitions */
+#define SCB_SFSR_LSERR_Pos                  7U                                            /*!< SCB SFSR: LSERR Position */
+#define SCB_SFSR_LSERR_Msk                 (1UL << SCB_SFSR_LSERR_Pos)                    /*!< SCB SFSR: LSERR Mask */
+
+#define SCB_SFSR_SFARVALID_Pos              6U                                            /*!< SCB SFSR: SFARVALID Position */
+#define SCB_SFSR_SFARVALID_Msk             (1UL << SCB_SFSR_SFARVALID_Pos)                /*!< SCB SFSR: SFARVALID Mask */
+
+#define SCB_SFSR_LSPERR_Pos                 5U                                            /*!< SCB SFSR: LSPERR Position */
+#define SCB_SFSR_LSPERR_Msk                (1UL << SCB_SFSR_LSPERR_Pos)                   /*!< SCB SFSR: LSPERR Mask */
+
+#define SCB_SFSR_INVTRAN_Pos                4U                                            /*!< SCB SFSR: INVTRAN Position */
+#define SCB_SFSR_INVTRAN_Msk               (1UL << SCB_SFSR_INVTRAN_Pos)                  /*!< SCB SFSR: INVTRAN Mask */
+
+#define SCB_SFSR_AUVIOL_Pos                 3U                                            /*!< SCB SFSR: AUVIOL Position */
+#define SCB_SFSR_AUVIOL_Msk                (1UL << SCB_SFSR_AUVIOL_Pos)                   /*!< SCB SFSR: AUVIOL Mask */
+
+#define SCB_SFSR_INVER_Pos                  2U                                            /*!< SCB SFSR: INVER Position */
+#define SCB_SFSR_INVER_Msk                 (1UL << SCB_SFSR_INVER_Pos)                    /*!< SCB SFSR: INVER Mask */
+
+#define SCB_SFSR_INVIS_Pos                  1U                                            /*!< SCB SFSR: INVIS Position */
+#define SCB_SFSR_INVIS_Msk                 (1UL << SCB_SFSR_INVIS_Pos)                    /*!< SCB SFSR: INVIS Mask */
+
+#define SCB_SFSR_INVEP_Pos                  0U                                            /*!< SCB SFSR: INVEP Position */
+#define SCB_SFSR_INVEP_Msk                 (1UL /*<< SCB_SFSR_INVEP_Pos*/)                /*!< SCB SFSR: INVEP Mask */
+
 /** \brief SCB Cache Level ID Register Definitions */
 #define SCB_CLIDR_LOUU_Pos                 27U                                            /*!< SCB CLIDR: LoUU Position */
 #define SCB_CLIDR_LOUU_Msk                 (7UL << SCB_CLIDR_LOUU_Pos)                    /*!< SCB CLIDR: LoUU Mask */
@@ -965,6 +990,19 @@ typedef struct
 /** \brief SCnSCB Interrupt Controller Type Register Definitions */
 #define SCnSCB_ICTR_INTLINESNUM_Pos         0U                                         /*!< ICTR: INTLINESNUM Position */
 #define SCnSCB_ICTR_INTLINESNUM_Msk        (0xFUL /*<< SCnSCB_ICTR_INTLINESNUM_Pos*/)  /*!< ICTR: INTLINESNUM Mask */
+
+/** \brief SCnSCB Coprocessor Power Control Register Definitions */
+#define SCnSCB_CPPWR_SUS11_Pos             23U                                         /*!< CPPWR: SUS11 Position */
+#define SCnSCB_CPPWR_SUS11_Msk             (1UL << SCnSCB_CPPWR_SUS11_Pos)             /*!< CPPWR: SUS11 Mask */
+
+#define SCnSCB_CPPWR_SU11_Pos              22U                                         /*!< CPPWR: SU11 Position */
+#define SCnSCB_CPPWR_SU11_Msk              (1UL << SCnSCB_CPPWR_SU11_Pos)              /*!< CPPWR: SU11 Mask */
+
+#define SCnSCB_CPPWR_SUS10_Pos             21U                                         /*!< CPPWR: SUS10 Position */
+#define SCnSCB_CPPWR_SUS10_Msk             (1UL << SCnSCB_CPPWR_SUS10_Pos)             /*!< CPPWR: SUS10 Mask */
+
+#define SCnSCB_CPPWR_SU10_Pos              20U                                         /*!< CPPWR: SU10 Position */
+#define SCnSCB_CPPWR_SU10_Msk              (1UL << SCnSCB_CPPWR_SU10_Pos)              /*!< CPPWR: SU10 Mask */
 
 /*@} end of group CMSIS_SCnotSCB */
 
